@@ -1,0 +1,115 @@
+/* Global */
+body {
+  padding-top: 40px;
+  padding-bottom: 40px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main Container */
+.container {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Header */
+.header {
+  padding-bottom: 20px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+}
+
+.header h3 {
+  margin: 0;
+  font-weight: 600;
+  color: #444;
+}
+
+/* Jumbotron */
+.jumbotron {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.jumbotron h2 {
+  margin-bottom: 25px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Form Styling */
+.form-control {
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  padding: 10px;
+  transition: 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 8px rgba(102, 126, 234, 0.4);
+}
+
+.btn-primary {
+  background: #667eea;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: #5563d6;
+  transform: translateY(-2px);
+}
+
+/* Bookmark Results */
+#bookmarksResults {
+  margin-top: 20px;
+}
+
+.bookmark-card {
+  background: #f9f9f9;
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s ease;
+}
+
+.bookmark-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.bookmark-title {
+  font-weight: 600;
+  font-size: 16px;
+  color: #333;
+}
+
+.bookmark-actions a {
+  margin-left: 10px;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
+/* Footer */
+.footer {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+  text-align: center;
+  color: #777;
+}
